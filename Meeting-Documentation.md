@@ -13,4 +13,4 @@ Finalized roles
 Finalized AVC project plan  
 Discussed use of GitHub  
 Discussed installations & preparations  
-
+Decided on 2 - 3 meetings per week (Tuesdays and Thursdays)
