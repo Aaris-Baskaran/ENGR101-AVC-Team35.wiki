@@ -14,3 +14,11 @@ Finalized AVC project plan
 Discussed use of GitHub  
 Discussed installations & preparations  
 Decided on 2 - 3 meetings per week (Tuesdays and Thursdays)
+
+**Meeting 3 - June 9th: (Discord Voice Call)**
+
+Discussed current progress regarding core coding  
+Initial deadline too ambitious, extension deadline of core code set for 11th June  
+Possible reasoning for delay: Current workload of other courses is higher than normal between 8th June (Monday) to 11th June (Thursday)  
+Progress expected to increase from 11th June onward  
+
