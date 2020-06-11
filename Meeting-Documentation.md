@@ -1,5 +1,7 @@
 **Meeting 1 - June 3rd 3pm: (Discord Voice Call)**
 
+Marius Absent  
+
 Discussed AVC project plan  
 Decided on roles  
 Added team into GitHub  
@@ -24,5 +26,12 @@ Progress expected to increase from 11th June onward
   
 Meeting 3.1 - June 9th 6:30pm: (Discord text chat)  
 Work done after voice call meeting has produced possible working version of core code  
-Amending extended deadline for core code to 10th June to allow for testing
+Amending extended deadline for core code to 10th June to allow for testing  
 
+**Meeting 4 - June 11th 5pm: (Discord Voice Call)**
+
+Charles absent  
+
+Confirmed core code is working  
+Beginning on completion code  
+Discussed wiki content  
