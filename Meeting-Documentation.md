@@ -49,4 +49,11 @@ Discussed progress with completion code
 Discussed progress with challenge code  
 Determined work allocations and next steps to work towards deadline  
 
-**Meeting 7 - June 19th 10am: (Discord Voice Call)**
+**Meeting 7 - June 19th 10am: (Discord Voice Call)**  
+
+Marius absent  
+
+Discussed progress from June 18th  
+Program Architect to combine code produced by Program Developer (Charles Erasmus) with work they have done  
+Once suitable version of completion code has been produced Program Tester to test for errors and functionality  
+Next meeting set for June 19th 5pm to review progress  
