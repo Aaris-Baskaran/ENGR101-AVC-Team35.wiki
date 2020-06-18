@@ -35,3 +35,18 @@ Charles absent
 Confirmed core code is working  
 Beginning on completion code  
 Discussed wiki content  
+
+**Meeting 5 - June 16th 5pm: (Discord Voice Call)**  
+
+Discussed progress with completion code  
+Discussed up coming work clashes and how that would affect progress (COMP102 Assignment 9 & ENGR121 Test 2)  
+
+**Meeting 6 - June 18th 5pm: (Discord Voice Call)**  
+
+Marius absent
+
+Discussed progress with completion code  
+Discussed progress with challenge code  
+Determined work allocations and next steps to work towards deadline  
+
+**Meeting 7 - June 19th 10am: (Discord Voice Call)**
