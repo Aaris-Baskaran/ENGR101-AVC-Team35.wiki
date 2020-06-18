@@ -46,4 +46,13 @@ Team meeting held to discuss next steps; beginning on completion code
 Outline of completion code as pseudo code created and uploaded to GitHub by Program Architect  
 First version of completion code created and uploaded to GitHub by Program Architect  
 
-### Completion code milestone commenced
+### Completion code milestone commenced  
+
+## June 15th  
+Core code final testing do by Program Tester; Program determined to be functioning well  
+Completion code milestone date not achieved  
+
+## June 18th  
+Testing run by Program Tester yielded several errors  
+Team meeting held to discuss progress with regard to milestones and deadline  
+Program developer (Charles Erasmus) provided large contribution to completion code; Testing required
