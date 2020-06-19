@@ -24,7 +24,7 @@ Initial deadline too ambitious, extension deadline of core code set for 11th Jun
 Possible reasoning for delay: Current workload of other courses is higher than normal between 8th June (Monday) to 11th June (Thursday)  
 Progress expected to increase from 11th June onward  
   
-Meeting 3.1 - June 9th 6:30pm: (Discord text chat)  
+Meeting 3.1 - June 9th 6:30pm: (Discord Text Chat)  
 Work done after voice call meeting has produced possible working version of core code  
 Amending extended deadline for core code to 10th June to allow for testing  
 
@@ -56,4 +56,16 @@ Marius absent
 Discussed progress from June 18th  
 Program Architect to combine code produced by Program Developer (Charles Erasmus) with work they have done  
 Once suitable version of completion code has been produced Program Tester to test for errors and functionality  
-Next meeting set for June 19th 5pm to review progress  
+Next meeting set for June 19th 5pm to review progress 
+
+**Meeting 8 - June 19th 5pm: (Discord Voice Call)**  
+
+Marius & Charles absent  
+
+Discussed progress on both completion and challenge code  
+Full working version completed, however could not be run on windows (only MacOS)  
+Instructions added on README  
+
+Meeting 8.1 - June 19th 8pm: (Discord Text Chat)  
+No fixes for completion and challenge code on windows found  
+Code still runs fully functional on MacOS  
