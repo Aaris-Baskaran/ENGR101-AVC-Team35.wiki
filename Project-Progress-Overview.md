@@ -46,13 +46,30 @@ Team meeting held to discuss next steps; beginning on completion code
 Outline of completion code as pseudo code created and uploaded to GitHub by Program Architect  
 First version of completion code created and uploaded to GitHub by Program Architect  
 
-### Completion code milestone commenced  
+### Completion code milestone commenced 1 day after initial commencement date   
 
 ## June 15th  
 Core code final testing do by Program Tester; Program determined to be functioning well  
+Program Architect begun work on challenge code outline  
 Completion code milestone date not achieved  
+
+### Challenge code milestone commenced  
 
 ## June 18th  
 Testing run by Program Tester yielded several errors  
 Team meeting held to discuss progress with regard to milestones and deadline  
-Program developer (Charles Erasmus) provided large contribution to completion code; Testing required
+Program Architect has started and made good progress with challenge aspect of code  
+Program developer (Charles Erasmus) provided large contribution to completion code; Testing required  
+
+## June 19th  
+Program Architect finished Completion and challenge code; working on MacOS  
+Program Tester having program crashing on windows  
+README updated with install and run instructions from Program Architect  
+Tried with multiple windows computers; program crashes  
+Many attempts at bug fixing / work around's for windows have yielded no successful results  
+
+### Completion milestone achieved 4 days after initial due date  
+### Challenge milestone achieved 1 day after initial due date  
+
+### Project completed (Working version & instructions for MacOS)  
+
